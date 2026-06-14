@@ -1,0 +1,6 @@
+todo-max-61b19-firebase-adminsdk-fbsvc-6c8796a7a5.json
+__pycache__/
+*.pyc
+venv/
+.env
+.vscode/
