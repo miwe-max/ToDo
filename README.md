@@ -8,7 +8,7 @@ To use the program, run `python main.py` in the project directory with `todo-max
 
 My purpose was to build a scalable, secure task management system to showcase cloud database skills for fintech roles.
 
-[Software Demo Video](https://youtu.be/) 
+[Software Demo Video](https://www.youtube.com/watch?v=Ol-1asqFNq0) 
 
 # Cloud Database
 
